@@ -11,8 +11,8 @@
 <!-- CARD Estatísticas -->
 <div align="center" style="border: 1px solid #ccc; border-radius: 15px; padding: 20px; margin: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
   <h2 align="center"> Estatísticas GitHub</h2>
-  <img height="230em" src="https://github-readme-stats.vercel.app/api?username=Leonandutra&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="230em" src="https://github-readme-stats.vercel.app/api/top-langs?username=Leonandutra&layout=donut&langs_count=7&theme=algolia"/>
+  <img height="230em" src="https://github-readme-stats.vercel.app/api?username=Leonandutra&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="230em" src="https://github-readme-stats.vercel.app/api/top-langs?username=Leonandutra&layout=donut&langs_count=7&theme=tokyonight"/>
 </div>
 
 <!-- CARD Atividade -->
@@ -25,7 +25,7 @@
 <div align="center" style="border: 1px solid #ccc; border-radius: 15px; padding: 20px; margin: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
   <h2 align="center"> Minhas Skills</h2>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,html,css,python,bootstrap,arduino,vscode" />
+    <img src="https://skillicons.dev/icons?i=js,html,css,python,bootstrap,arduino,vscode," />
   </a>
 </div>
 
